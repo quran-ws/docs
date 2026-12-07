@@ -2,13 +2,13 @@
 
 # بنية المستودع
 
-المحتوى مكتوب بـMarkdown عادي داخل `content/` ليبقى مقروءًا على GitHub مباشرة، ويعرضه موقع [quran.ws](https://quran.ws/docs/) الذي يقرأ الصفحات من هذا المستودع عند إصدار مثبت. و`standards/` هو المصدر المقروء آليًا، و`tools/` يشتق منه ويفحصه ويولّد الصفحات والمهارة.
+المحتوى مكتوب بـMarkdown عادي داخل `content/` ليبقى مقروءًا على GitHub. و`standards/` هو المصدر المقروء آليًا، و`tools/` يشتق منه ويفحصه ويولّد الصفحات والمهارة.
 
 </div>
 
 # Repository layout
 
-Content is authored as plain Markdown under `content/`, so it stays readable on GitHub, and is published by the [quran.ws](https://quran.ws/docs/) site, which syncs the pages from this repository at a pinned ref. `standards/` is the machine-readable source; `tools/` derives from it, checks it, and generates the pages and the skill.
+Content is authored as plain Markdown under `content/`, so it stays readable on GitHub. `standards/` is the machine-readable source; `tools/` derives from it, checks it, and generates the pages and the skill.
 
 ```text
 guidelines/
