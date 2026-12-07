@@ -4,8 +4,8 @@
 
 **How Quran.ws builds software that handles the Qurʾān: naming, the text, versioning and corrections, engineering, and repositories. Every rule is one sentence, an example, and the check that catches a violation.**
 
-<a href="https://quran.ws/docs/guidelines/naming/"><img alt="Read the guidelines" src="https://img.shields.io/badge/Read_the_guidelines-15705D?style=for-the-badge&labelColor=102F29"></a>
-<a href="https://quran.ws/docs/guidelines/reference/dictionary/"><img alt="Documentation" src="https://img.shields.io/badge/Documentation-102F29?style=for-the-badge&labelColor=102F29"></a>
+<a href="content/en/naming.md"><img alt="Read the guidelines" src="https://img.shields.io/badge/Read_the_guidelines-15705D?style=for-the-badge&labelColor=102F29"></a>
+<a href="content/en/reference/dictionary.md"><img alt="Documentation" src="https://img.shields.io/badge/Documentation-102F29?style=for-the-badge&labelColor=102F29"></a>
 
 </div>
 
@@ -30,24 +30,6 @@ Use it when you are naming a table, storing Qurʾānic text, releasing a dataset
 # would have written differently, renames nothing
 python3 skills/quranic-terminology/scripts/audit_terminology.py src --strict
 ```
-
-## Where the documentation is
-
-Everything about using it lives on the site. This repository is the source.
-
-| | |
-|---|---|
-| **Start with naming** | [quran.ws/docs/guidelines/naming/](https://quran.ws/docs/guidelines/naming/) |
-| **The dictionary** | [quran.ws/docs/guidelines/reference/dictionary/](https://quran.ws/docs/guidelines/reference/dictionary/) |
-| **Qurʾān text** | [quran.ws/docs/guidelines/quranic-text/](https://quran.ws/docs/guidelines/quranic-text/) |
-| **Versioning and corrections** | [quran.ws/docs/guidelines/versioning/](https://quran.ws/docs/guidelines/versioning/) |
-| **Engineering** | [quran.ws/docs/guidelines/engineering/](https://quran.ws/docs/guidelines/engineering/) |
-| **Repositories and licensing** | [quran.ws/docs/guidelines/repositories/](https://quran.ws/docs/guidelines/repositories/) |
-| **Waqf and open licensing** | [quran.ws/docs/guidelines/licensing/](https://quran.ws/docs/guidelines/licensing/) |
-| **Registries, the standard, the decisions** | [quran.ws/docs/guidelines/reference/registries/](https://quran.ws/docs/guidelines/reference/registries/) |
-| **بالعربية** | [quran.ws/docs/guidelines/ar/naming/](https://quran.ws/docs/guidelines/ar/naming/) |
-| **How to contribute** | [quran.ws/docs/contribute/](https://quran.ws/docs/contribute/) |
-| **Licensing in full** | [quran.ws/docs/reference/licensing](https://quran.ws/docs/reference/licensing) |
 
 ## What is in here
 

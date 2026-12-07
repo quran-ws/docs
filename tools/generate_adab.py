@@ -13,7 +13,7 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = ROOT / "content" / "pages"
-SITE = "https://quran.ws/docs/guidelines"
+SITE = "https://github.com/quran-ws/docs/blob/main/content/en"
 
 # (page, rule id) in the order the skill lists them
 RULES = [
@@ -62,7 +62,7 @@ def main():
     ]
     for page, rid in RULES:
         number, rule = docs[page][rid]
-        lines.append(f"- **{rule['rule']}** ({titles[page]} {number}, {SITE}/{page}/)")
+        lines.append(f"- **{rule['rule']}** ({titles[page]} {number}, {SITE}/{page}.md)")
     text = "\n".join(lines) + "\n"
     if len(sys.argv) > 1:
         pathlib.Path(sys.argv[1]).write_text(text, encoding="utf8")
