@@ -38,7 +38,18 @@ surah   ayah   word   mushaf   tajwid
 
 *يفحصه:* يوقف `tools/build_aliases.py` البناء إذا اشترك مدخلان في اسم واحد بأي تهجئة مسجلة لهما.
 
-**1.3** ابحث عن الاسم في القاموس قبل أن تكتبه، لأن أكثر الأسماء «الجديدة» تهجئات لمداخل موجودة.
+**1.3** يُسمّى المصحف المطبوع `<riwayah>-<publisher>-<year>` بسنة الطبعة الهجرية، ويبقى الاسم نفسه في كل مستودع ومسار وملف.
+
+```text
+hafs-kfgqpc-1441   hafs-kfgqpc-1405   duri-kfgqpc-1443   qalun-kfgqpc-1443
+hafs-kfgqpc-1440-large      a word after the year when one year has more than one print
+```
+
+يُكتب اسم الرواية برمزه في السجل، و`kfgqpc` هو مجمع الملك فهد لطباعة المصحف الشريف. وفي [قائمة المصاحف](https://github.com/quran-ws/quran-text/blob/main/data/mushafs.json) في quran-text اسم كل مصحف وناشره وسنته ومصدر السنة. ويذكر كل إصدار في ملفاته اسم المصحف وطبعته. وتبقى الإصدارات السابقة لهذه القاعدة بأسمائها، مثل `hafs-kfqc-1441` و`douri-kfqc-1443`.
+
+*يفحصه:* اختبارات الإصدار في quran-text، وسكربتات الحزم في quran-svg وquran-svg-elements، وهي ترفض المصحف إذا اختلف اسمه عن بياناته.
+
+**1.4** ابحث عن الاسم في القاموس قبل أن تكتبه، لأن أكثر الأسماء «الجديدة» تهجئات لمداخل موجودة.
 
 ```bash
 python3 skills/quranic-terminology/scripts/lookup.py aya verse "Waqf Lazim" مصحف
@@ -47,7 +58,7 @@ python3 skills/quranic-terminology/scripts/lookup.py --search waqf
 
 *يفحصه:* يبلغ `audit_terminology.py --strict` عن التهجئة غير المعتمدة ويذكر المدخل الذي تنتمي إليه.
 
-**1.4** اقترح إضافة المفهوم غير الموجود في القاموس قبل دمج الكود الذي يحتاج إليه.
+**1.5** اقترح إضافة المفهوم غير الموجود في القاموس قبل دمج الكود الذي يحتاج إليه.
 
 يمكن للمشروع الاحتفاظ بمفاهيمه الخاصة في مجلد مفاهيم بجانب مجلد المعيار، إذا كان تعريفها لا يستند إلى القرآن أو المصحف ([المساهمة في القاموس](/guidelines/ar/reference/dictionary/#contributing)).
 
