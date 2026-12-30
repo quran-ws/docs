@@ -30,7 +30,7 @@ The unit of versioning is the dataset, not the repository or the app.
 ```json
 {
   "dataset": "text",
-  "mushaf_edition": "madinah_hafs_1441",
+  "mushaf_edition": "hafs-kfgqpc-1441",
   "riwayah": "hafs_an_asim",
   "ayah_numbering_system": "kufi",
   "version": "2.0.0",
