@@ -58,6 +58,18 @@ sections:
         note_ar: "يلزم توحيد تهجئة الاسم بين المستودعات المرتبطة أيضًا؛ فإذا كتبت حزمة `hafs-kfgqpc` في ملف `manifest` و`hafs-kfqc` في صفحاتها، أو كتب فهرس `qalon` و`douri` و`sousi` بينما يستخدم `dataset` النصي `qalun` و`duri` و`susi`، احتاج كل مشروع يستخدم هذه البيانات إلى جدول يربط التهجئات ببعضها."
         checked_by: "`tools/build_aliases.py` fails the build when two entries claim one name, in any of their spellings."
         checked_by_ar: "يوقف `tools/build_aliases.py` البناء إذا اشترك مدخلان في اسم واحد بأي تهجئة مسجلة لهما."
+      - id: mushaf-id
+        rule: A printed mushaf is named `<riwayah>-<publisher>-<year>`, with the Hijri year that identifies the print, and the name is the same in every repository, path and file.
+        rule_ar: "يُسمّى المصحف المطبوع `<riwayah>-<publisher>-<year>` بالسنة الهجرية التي تميّز الطبعة، ويبقى الاسم نفسه في كل مستودع ومسار وملف."
+        example: |
+          ```text
+          hafs-kfgqpc-1441   hafs-kfgqpc-1405   duri-kfgqpc-1443   qalun-kfgqpc-1443
+          hafs-kfgqpc-1440-large      a word after the year when one year has more than one print
+          ```
+        note: The riwayah is its registry code, and `kfgqpc` is the King Fahd Glorious Qur'an Printing Complex. The [list of mushafs](https://github.com/quran-ws/quran-text/blob/main/data/mushafs.json) in quran-text gives each name with its publisher, its year and what that year rests on. A release says in its own files which mushaf and which print it holds. Releases made before this rule keep the names they had, such as `hafs-kfqc-1441` and `douri-kfqc-1443`.
+        note_ar: "يُكتب اسم الرواية برمزه في السجل، و`kfgqpc` هو مجمع الملك فهد لطباعة المصحف الشريف. وفي [قائمة المصاحف](https://github.com/quran-ws/quran-text/blob/main/data/mushafs.json) في quran-text اسم كل مصحف وناشره وسنته ومصدر السنة. ويذكر كل إصدار في ملفاته اسم المصحف وطبعته. وتبقى الإصدارات السابقة لهذه القاعدة بأسمائها، مثل `hafs-kfqc-1441` و`douri-kfqc-1443`."
+        checked_by: "The release tests of quran-text."
+        checked_by_ar: "اختبارات الإصدار في quran-text."
       - id: resolve-before-inventing
         rule: Resolve a name in the dictionary before you write it, because most "new" names are a spelling of an entry that exists.
         rule_ar: "ابحث عن الاسم في القاموس قبل أن تكتبه، لأن أكثر الأسماء «الجديدة» تهجئات لمداخل موجودة."

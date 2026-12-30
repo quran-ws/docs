@@ -119,7 +119,7 @@ SCHEMA_WORDS = {
     "example_ar", "note_ar", "checked_by_ar",
     # the proposed manifest and erratum fields of the versioning page
     "source_hash", "derived_from", "fixed_in", "confirmed_by", "confirmed_on",
-    "source_error", "transmission_error", "display_error", "madinah_hafs_1441",
+    "source_error", "transmission_error", "display_error", "hafs-kfgqpc-1441",
     # columns and headers the engineering page shows
     "has_basmalah", "line_number", "audio_sha256", "text_version",
     # names a survey found and the pages quote as what not to do

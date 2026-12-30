@@ -40,7 +40,18 @@ One name means one spelling across sibling repositories as well; a bundle that w
 
 *Checked by:* `tools/build_aliases.py` fails the build when two entries claim one name, in any of their spellings.
 
-**1.3** Resolve a name in the dictionary before you write it, because most "new" names are a spelling of an entry that exists.
+**1.3** A printed mushaf is named `<riwayah>-<publisher>-<year>`, with the Hijri year that identifies the print, and the name is the same in every repository, path and file.
+
+```text
+hafs-kfgqpc-1441   hafs-kfgqpc-1405   duri-kfgqpc-1443   qalun-kfgqpc-1443
+hafs-kfgqpc-1440-large      a word after the year when one year has more than one print
+```
+
+The riwayah is its registry code, and `kfgqpc` is the King Fahd Glorious Qur'an Printing Complex. The [list of mushafs](https://github.com/quran-ws/quran-text/blob/main/data/mushafs.json) in quran-text gives each name with its publisher, its year and what that year rests on. A release says in its own files which mushaf and which print it holds. Releases made before this rule keep the names they had, such as `hafs-kfqc-1441` and `douri-kfqc-1443`.
+
+*Checked by:* The release tests of quran-text.
+
+**1.4** Resolve a name in the dictionary before you write it, because most "new" names are a spelling of an entry that exists.
 
 ```bash
 python3 skills/quranic-terminology/scripts/lookup.py aya verse "Waqf Lazim" مصحف
@@ -49,7 +60,7 @@ python3 skills/quranic-terminology/scripts/lookup.py --search waqf
 
 *Checked by:* `audit_terminology.py --strict` reports a spelling that is not the canonical one, with the entry it resolves to.
 
-**1.4** A concept the dictionary lacks is proposed there before the code that needs it is merged, not after.
+**1.5** A concept the dictionary lacks is proposed there before the code that needs it is merged, not after.
 
 A project may keep concepts of its own, in a concepts directory beside the standard's, when the concept cannot be defined by the Quran or the mushaf ([dictionary contribution guide](/guidelines/en/reference/dictionary/#contributing)).
 
